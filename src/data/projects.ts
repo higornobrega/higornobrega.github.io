@@ -14,8 +14,7 @@ export const projects: Project[] = [
     category: 'React · TypeScript · Estudo de caso',
     icon: 'scale',
     accent: '#11abb0',
-    context:
-      'Sistema de processo judicial eletrônico do Tribunal de Justiça de Goiás.',
+    context: 'Sistema de processo judicial eletrônico do Tribunal de Justiça de Goiás.',
     contributions: [
       'Funcionalidades de processos, audiências, magistrados, planejamento e atividades.',
       'Implementação de rotas e permissões.',
