@@ -1,0 +1,104 @@
+.nav {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 100;
+  font: var(--weight-bold) 0.75rem var(--font-sans);
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  transition:
+    opacity var(--duration) var(--ease),
+    visibility var(--duration) var(--ease),
+    background-color var(--duration) var(--ease);
+}
+
+.list {
+  display: flex;
+  justify-content: center;
+  min-height: var(--nav-height);
+  margin: 0;
+}
+
+.link {
+  display: inline-block;
+  padding: 8px 13px;
+  line-height: 32px;
+  color: var(--color-on-dark);
+  transition: color var(--duration-fast) var(--ease);
+}
+
+.link:hover {
+  color: var(--color-accent);
+}
+
+.link[aria-current='location'] {
+  color: var(--color-highlight);
+}
+
+.toggle {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .solid {
+    background-color: var(--color-nav);
+  }
+
+  /* Some no meio do banner, mas continua visível se o foco estiver nele */
+  .hidden:not(:focus-within) {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+@media (max-width: 899px) {
+  .nav {
+    font-size: 0.6875rem;
+    letter-spacing: 1.5px;
+  }
+}
+
+@media (max-width: 767px) {
+  .nav {
+    inset: 0 0 auto auto;
+    font-size: 0.75rem;
+  }
+
+  .toggle {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    margin-right: 30px;
+    margin-left: auto;
+    border: none;
+    background: var(--color-highlight-strong);
+    color: var(--color-on-dark);
+    font-size: 1.25rem;
+    cursor: pointer;
+  }
+
+  .list {
+    display: none;
+    flex-direction: column;
+    margin: 12px 30px 0;
+    padding: 30px 20px 48px;
+    background: var(--color-menu);
+  }
+
+  .list.open {
+    display: flex;
+  }
+
+  .list li {
+    padding: 0 4%;
+    border-bottom: 1px dotted var(--color-border-dark);
+  }
+
+  .link {
+    display: block;
+    margin: 12px 0;
+    padding: 0;
+    min-width: 12rem;
+    line-height: 1.5rem;
+  }
+}
