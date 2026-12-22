@@ -1,0 +1,131 @@
+.hero {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: var(--nav-height) 0 var(--space-8);
+  overflow: hidden;
+  text-align: center;
+  background: var(--color-hero) url('../../assets/images/hero-960.webp') no-repeat top center /
+    cover;
+}
+
+@media (min-width: 961px) {
+  .hero {
+    background-image: url('../../assets/images/hero-1920.webp');
+  }
+}
+
+.banner {
+  width: 85%;
+}
+
+.title {
+  margin: 0 auto 18px;
+  color: var(--color-on-dark);
+  font-size: clamp(2.5rem, 9vw, 5.625rem);
+  line-height: 1.1;
+  letter-spacing: -2px;
+  text-shadow: 0 1px 3px rgb(0 0 0 / 0.8);
+}
+
+.lead {
+  width: 70%;
+  margin: 0 auto;
+  color: var(--color-hero-lead);
+  font: 1.125rem/1.9 var(--font-serif);
+  text-shadow: 0 1px 2px rgb(0 0 0 / 0.5);
+}
+
+.lead a {
+  color: var(--color-on-dark);
+}
+
+.lead a {
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent);
+  text-underline-offset: 4px;
+}
+
+.lead a:hover {
+  color: var(--color-accent);
+}
+
+.divider {
+  width: 60%;
+  margin: 18px auto 24px;
+  border: 0;
+  border-top: 1px solid rgb(150 150 150 / 0.1);
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-5);
+  margin: 24px 0;
+  font-size: 1.875rem;
+  text-shadow: 0 1px 2px rgb(0 0 0 / 0.8);
+}
+
+.social a {
+  display: block;
+  padding: 4px;
+  color: var(--color-on-dark);
+}
+
+.social a:hover {
+  color: var(--color-accent);
+}
+
+.scrollDown {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  translate: -50% 0;
+  color: var(--color-on-dark);
+  font-size: 2.625rem;
+  line-height: 1;
+  transition: color var(--duration) var(--ease);
+}
+
+.scrollDown:hover {
+  color: var(--color-accent);
+}
+
+@media (max-width: 899px) {
+  .lead {
+    width: 80%;
+    font-size: 1.0625rem;
+  }
+
+  .divider {
+    width: 65%;
+    margin: 12px auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .title {
+    letter-spacing: -1px;
+  }
+
+  .lead {
+    width: 92%;
+    font-size: 1rem;
+  }
+
+  .divider {
+    width: 80%;
+    margin: 18px auto;
+  }
+
+  .social {
+    gap: var(--space-3);
+    font-size: 1.5rem;
+  }
+
+  .scrollDown {
+    display: none;
+  }
+}
